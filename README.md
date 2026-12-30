@@ -1,55 +1,43 @@
-# BMX y Nu Metal - Cultura Urbana
+# Urban Culture
 
-Pre-entrega 9 - Desarrollo Web | Coderhouse.
+Proyecto Final - Desarrollo Web | Coderhouse.
 
-Sitio web informativo dedicado al BMX, el Nu Metal y su
-relación con la cultura urbana, el deporte y la música.
+Sitio web dedicado al BMX, Skateboarding y Nu Metal como expresiones de la cultura urbana.
 
-## Páginas del sitio
+## Páginas
 
-- Inicio: presentación del BMX y el Nu Metal.
-- Historia: origen y evolución de ambas culturas.
-- Urban Style: BMX Freestyle, acrobacias y música.
-- Urban Racing: BMX Race, competición y entrenamiento.
-- Contacto: comunidad y formulario de contacto demostrativo.
+- Inicio
+- Historia
+- Urban Style
+- Urban Racing
+- Contacto
 
 ## Tecnologías utilizadas
 
-- HTML5.
-- CSS3.
-- Bootstrap 5.3.3.
-- SASS (SCSS).
-- Animate.css 4.1.1.
-- Google Fonts.
-- Git y GitHub.
+- HTML5
+- CSS3
+- SASS (SCSS)
+- Bootstrap 5
+- Animate.css
+- Git y GitHub
+- Vercel
 
-## Características del proyecto
+## Características
 
-- Diseño responsive con enfoque Mobile First.
-- Componentes Bootstrap personalizados con clases propias.
-- Organización de SCSS mediante archivos parciales.
-- Uso de variables, nesting, mixins y extends.
-- Transiciones y animaciones CSS.
-- Integración de videos de YouTube y enlaces de Spotify.
+- Diseño responsive y temática oscura.
+- Arquitectura SCSS mediante partials.
+- Variables, mixins, nesting y extends.
+- Animaciones nativas y externas.
+- SEO y accesibilidad.
+- Contenido multimedia.
 
-## SEO y accesibilidad
+## Compilación SCSS
 
-- HTML semántico.
-- Títulos y meta descriptions personalizados.
-- Palabras clave relacionadas con cada página.
-- Jerarquía de encabezados.
-- Imágenes con texto alternativo.
-- Contraste de colores.
-- Navegación mediante teclado.
-- Tipografía centralizada en SCSS.
+`sass scss/main.scss styles/style.css --no-source-map`
 
-## Compilación de estilos
+## Sitio web en producción
 
-`sass scss/main.scss css/style.css --no-source-map`
-
-## GitHub Pages
-
-https://pideritcoder.github.io/Pre-entrega-9-BMX-Nu-Metal/
+https://proyecto-final-urban-culture.vercel.app/
 
 ## Autor
 
