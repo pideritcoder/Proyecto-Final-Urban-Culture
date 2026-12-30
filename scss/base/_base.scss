@@ -3,7 +3,7 @@
 // Estilos generales del sitio.
 body {
   font-family: variables.$fuente-principal;
-  background-color: variables.$color-blanco;
+  background-color: variables.$color-fondo;
   color: variables.$color-texto;
   overflow-wrap: break-word;
 }
@@ -45,7 +45,7 @@ figcaption {
   left: 16px;
   z-index: 1100;
   padding: 12px;
-  background-color: variables.$color-blanco;
+  background-color: variables.$color-fondo;
   color: variables.$color-enlace;
 
   &:focus {

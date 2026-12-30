@@ -1,29 +1,26 @@
 @use "../utilities/variables";
 
-// Encabezado del sitio.
 header {
   border-bottom: 3px solid variables.$color-acento;
 }
 
-// Portada principal.
 .portada {
   padding: variables.$espacio;
   background: linear-gradient(
     120deg,
-    variables.$color-acordeon-activo,
-    variables.$color-blanco
+    variables.$color-suave,
+    variables.$color-fondo
   );
+  color: variables.$color-texto;
   border-radius: variables.$radio;
 }
 
-// Adaptación para tablets.
 @media (min-width: 768px) {
   .portada {
     padding: variables.$espacio * 2;
   }
 }
 
-// Adaptación para computadores.
 @media (min-width: 1024px) {
   .portada {
     padding: variables.$espacio * 3;
